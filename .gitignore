@@ -1,0 +1,49 @@
+# --- Environment files ---
+.env
+.env.*
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+build/
+dist/
+wheels/
+
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Dev databases (SQLite)
+*.sqlite3
+*.db
+database.db
+dev.db
+
+# --- Node / Next.js ---
+node_modules/
+.next/
+out/
+
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+*.tsbuildinfo
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
