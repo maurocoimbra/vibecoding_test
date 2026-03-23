@@ -1,10 +1,5 @@
-import MessagesList from "../components/MessagesList";
+import HelloWorldDashboard from "~/components/HelloWorldDashboard";
 
-export default function home() {
-  return (
-    <>
-      <h1>Messages</h1>
-      <MessagesList />
-    </>
-  );
+export default function HomePage() {
+  return <HelloWorldDashboard />;
 }
