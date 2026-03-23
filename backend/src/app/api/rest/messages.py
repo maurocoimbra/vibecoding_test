@@ -1,7 +1,7 @@
 from fastapi import APIRouter, Depends, HTTPException, Query
-from ..models.message import Message as MessageModel
-from ..schemas.message import Message, MessageCreate
-from ..database.session import get_session
+from ...models.message import Message as MessageModel
+from ...schemas.message import Message, MessageCreate
+from ...database.session import get_session
 from sqlalchemy.orm import Session
 from typing import List
 from uuid import UUID
