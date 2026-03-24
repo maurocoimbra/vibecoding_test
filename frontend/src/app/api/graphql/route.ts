@@ -1,5 +1,6 @@
-const backendGraphqlUrl =
-  process.env.BACKEND_GRAPHQL_URL ?? "http://localhost:8000/graphql";
+import { getBackendOrigin } from "~/lib/backend-origin";
+
+const backendGraphqlUrl = `${getBackendOrigin()}/graphql`;
 
 async function proxyGraphql(request: Request) {
   try {

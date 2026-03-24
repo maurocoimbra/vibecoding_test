@@ -1,5 +1,5 @@
-import HelloWorldDashboard from "~/components/HelloWorldDashboard";
+import WorkflowLanding from "~/components/WorkflowLanding";
 
 export default function HomePage() {
-  return <HelloWorldDashboard />;
+  return <WorkflowLanding />;
 }
