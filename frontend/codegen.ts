@@ -1,7 +1,7 @@
 import type { CodegenConfig } from '@graphql-codegen/cli'
 
 const config: CodegenConfig = {
-  schema: 'http://localhost:8000/graphql', // Your GraphQL API endpoint
+  schema: 'http://localhost:8080/graphql',
   documents: ['src/**/*.tsx', 'src/**/*.ts'], // Files containing your GraphQL operations
   generates: {
     './src/generated/graphql.ts': {

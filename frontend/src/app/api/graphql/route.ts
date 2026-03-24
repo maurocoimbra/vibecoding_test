@@ -1,5 +1,5 @@
 const backendGraphqlUrl =
-  process.env.BACKEND_GRAPHQL_URL ?? "http://localhost:8000/graphql";
+  process.env.BACKEND_GRAPHQL_URL ?? "http://localhost:8080/graphql";
 
 async function proxyGraphql(request: Request) {
   try {
