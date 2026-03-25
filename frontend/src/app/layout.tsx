@@ -1,5 +1,7 @@
 import "../styles/globals.css";
 
+import { AppNav } from "~/components/AppNav";
+
 import { Providers } from "./providers";
 
 export const metadata = {
@@ -16,7 +18,10 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className="font-sans">
-        <Providers>{children}</Providers>
+        <Providers>
+          <AppNav />
+          {children}
+        </Providers>
       </body>
     </html>
   );

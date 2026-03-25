@@ -1,5 +1,5 @@
-import HelloWorldDashboard from "~/components/HelloWorldDashboard";
+import ExpenseDashboard from "~/components/ExpenseDashboard";
 
 export default function HomePage() {
-  return <HelloWorldDashboard />;
+  return <ExpenseDashboard />;
 }
