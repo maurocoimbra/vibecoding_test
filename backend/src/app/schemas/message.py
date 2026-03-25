@@ -9,6 +9,7 @@ class Message(BaseModel):
     id: UUID
     content: str
     created_at: datetime
+    updated_at: datetime
 
 class MessageCreate(BaseModel):
     content: str = Field(default="Default message")

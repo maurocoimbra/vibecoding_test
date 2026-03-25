@@ -28,6 +28,7 @@ export type Message = {
   content: Scalars['String']['output'];
   createdAt: Scalars['DateTime']['output'];
   id: Scalars['UUID']['output'];
+  updatedAt: Scalars['DateTime']['output'];
 };
 
 export type Mutation = {
